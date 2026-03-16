@@ -79,6 +79,37 @@ h1 {
     .navbar__container {
         justify-self: center;
         max-width: 570px;
+    }
+}
 
+@media screen and (max-width: 560px) {
+    .body {
+        max-width: 560px;
+        width: 95%;
+    }
+
+    h1 {
+        font-size: 36px;
+        line-height: 40px;
+        margin-top: 100px;
+    }
+    p {
+        font-size: 12px;
+        line-height: 18px;
+        max-width: 250px;
+        justify-self: center;
+    }
+
+    .section__1 {
+        justify-self: center;
+        justify-content: center;
+    }
+    .section__1-img {
+        max-width: 300px;
+    }
+
+    .navbar__item {
+        display: none;
+    }
 }
 
